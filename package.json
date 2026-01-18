@@ -1,0 +1,20 @@
+{
+  "name": "producthunt-leads",
+  "version": "1.0.0",
+  "description": "Product Hunt scraper with Puppeteer and Resend email integration",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["producthunt", "scraper", "puppeteer", "email"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^21.6.1",
+    "resend": "^3.1.0",
+    "dotenv": "^16.3.1"
+  }
+}
+
